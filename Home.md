@@ -2,7 +2,7 @@ Welcome to the QuakeSingleplayerMap_AfterDark wiki!
 
 [Theme](https://github.com/TJCampo/QuakeSingleplayerMap_AfterDark/wiki/Theme)
 
-[Wads]()
+[Wads](https://github.com/TJCampo/QuakeSingleplayerMap_AfterDark/wiki/Wads)
 
 [Areas and Bubble Map](https://github.com/TJCampo/QuakeSingleplayerMap_AfterDark/wiki/Areas-and-Bubble-Map)
 
