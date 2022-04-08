@@ -1,5 +1,10 @@
 There are seven distinct areas in this level that the player goes through. These areas all support the theme of the level as well as have their own narrative and gameplay purposes. 
 
+I also made a bubble map with simple nodes to better visualize where the areas are within the level and how they interconnect. 
+
+![Concept Map (1)](https://user-images.githubusercontent.com/82006286/162386530-f03fafec-4568-4ff0-8a0f-175a22c40246.jpg)
+
+
 
 ## Manor Entrance 
 Concept Images
