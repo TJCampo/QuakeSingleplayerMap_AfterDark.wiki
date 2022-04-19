@@ -66,10 +66,17 @@ The knight is a melee enemy with high speed and low health. It is capable of a l
 
 ![group](https://user-images.githubusercontent.com/82006286/164108691-9dbc8587-263c-42cb-b5ce-f3320fc67624.png)
 
-
 Having Knights in groups makes them a more intimidating threat, the arena also has some cover for the player to kite them around to make up for their speed. A balance of enemy numbers and maneuverability in the level make for an interesting challenge. 
 
 ![ai](https://user-images.githubusercontent.com/82006286/164109517-cafcbb24-5dd2-4e21-8f02-a1a0bd572227.png)
 
 
-Their AI is easily abusable when you introduce verticality, even with easy paths to get to it. It is an important detail to remember when creating levels with Knights. When using verticality, think wisely on how Knights are used. 
+Their AI is easily abusable when you introduce verticality, even with easy paths to get to it. It is an important detail to remember when creating levels with Knights. When using verticality, think wisely about how Knights are used. 
+
+![ogreg](https://user-images.githubusercontent.com/82006286/164110635-40bd6796-6dc0-4f13-bd62-fceca4da0ae1.png)
+
+Ogres can kill players very fast which makes them a major threat to the player. They need plenty of space to maneuver as well as some high-power weapons to fight back. The player needs to find the sweet spot where the Ogre is too far to reach with their chainsaw, but not far enough to start using their grenade launcher. 
+
+![higloladf](https://user-images.githubusercontent.com/82006286/164112527-cdb335ee-e556-4557-b2a3-0d9ce75c549a.png)
+
+Having a mix of Ogres that use ranged and melee combat creates difficult encounters the player must overcome. 
