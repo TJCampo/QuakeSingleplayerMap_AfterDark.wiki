@@ -60,6 +60,7 @@ Scrags together are a great way to force the player into moving since they fire 
 Scrags work well with ground-based enemies like zombies, splitting the player's attention and forcing them to prioritize one over the other. The verticality and openness of the level give the player space to fight this big group battle. 
 
 
+## Knight Metrics
 ![knight](https://user-images.githubusercontent.com/82006286/164107574-9c7a3555-4192-4295-9aed-1be7136bc552.png)
 
 The knight is a melee enemy with high speed and low health. It is capable of a lot of damage if the player remains stationary as its attack does more damage over time. Having this enemy in tight areas works best, but the player also needs to have enough space to keep some distance from the knight. 
@@ -73,6 +74,8 @@ Having Knights in groups makes them a more intimidating threat, the arena also h
 
 Their AI is easily abusable when you introduce verticality, even with easy paths to get to it. It is an important detail to remember when creating levels with Knights. When using verticality, think wisely about how Knights are used. 
 
+
+## Ogre Metrics
 ![ogreg](https://user-images.githubusercontent.com/82006286/164110635-40bd6796-6dc0-4f13-bd62-fceca4da0ae1.png)
 
 Ogres can kill players very fast which makes them a major threat to the player. They need plenty of space to maneuver as well as some high-power weapons to fight back. The player needs to find the sweet spot where the Ogre is too far to reach with their chainsaw, but not far enough to start using their grenade launcher. 
