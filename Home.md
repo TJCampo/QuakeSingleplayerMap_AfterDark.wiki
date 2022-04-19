@@ -8,3 +8,5 @@ Welcome to the QuakeSingleplayerMap_AfterDark wiki!
 
 [Enemies](https://github.com/TJCampo/QuakeSingleplayerMap_AfterDark/wiki/Enemies)
 
+[Enemy and Level Metrics](https://github.com/TJCampo/QuakeSingleplayerMap_AfterDark/wiki/Enemy-and-Level-Metrics)
+
