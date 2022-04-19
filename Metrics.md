@@ -1,4 +1,4 @@
-For reference, the player character is 32x32X48 Quake units.
+For reference, the player character is 32X32X48 Quake units.
 
 1. The narrowest path in the level is 64 Quake units wide.
 2. The standard path is 96 Quake units wide.
