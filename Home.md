@@ -12,3 +12,5 @@ Welcome to the QuakeSingleplayerMap_AfterDark wiki!
 
 [Enemy and Level Metrics](https://github.com/TJCampo/QuakeSingleplayerMap_AfterDark/wiki/Enemy-and-Level-Metrics)
 
+[Lighting and Textures](https://github.com/TJCampo/QuakeSingleplayerMap_AfterDark/wiki/Lighting-and-Textures)
+
