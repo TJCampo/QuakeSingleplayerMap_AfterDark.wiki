@@ -14,3 +14,5 @@ Welcome to the QuakeSingleplayerMap_AfterDark wiki!
 
 [Lighting and Textures](https://github.com/TJCampo/QuakeSingleplayerMap_AfterDark/wiki/Lighting-and-Textures)
 
+[Iteration](https://github.com/TJCampo/QuakeSingleplayerMap_AfterDark/wiki/Iteration)
+
