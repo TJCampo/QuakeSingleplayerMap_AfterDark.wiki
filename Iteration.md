@@ -14,7 +14,8 @@ My solution was addressed when I began lighting my level. I made the area behind
 ## Issue 2
 The biggest complaint I got from playtesting was the pipe area. Many players fell off the pipes and were frustrated with the movement. I liked the challenge this gave players and thought it was more interesting with the pipes. I also had a playtester explain that they also liked the pipe area. I came to a compromise. 
 
-![oldmap](https://user-images.githubusercontent.com/82006286/167730193-c16799f5-6e41-4903-b97e-c96579d7c242.png)
+![noplat](https://user-images.githubusercontent.com/82006286/167731880-af9a78f0-baef-49c7-a5fc-37faaebef01b.png)
+
 
 ![plats](https://user-images.githubusercontent.com/82006286/167730471-93de2adb-1bc5-4471-85f5-5c969b1f014a.png)
 
