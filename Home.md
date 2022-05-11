@@ -16,7 +16,7 @@ Welcome to the QuakeSingleplayerMap_AfterDark wiki!
 
 [Iteration](https://github.com/TJCampo/QuakeSingleplayerMap_AfterDark/wiki/Iteration)
 
-[Playtest 1]()
+[Playtest 1](https://github.com/TJCampo/QuakeSingleplayerMap_AfterDark/wiki/Playtest-Round-1)
 
 [Playtest 2](https://github.com/TJCampo/QuakeSingleplayerMap_AfterDark/wiki/Playtesting-Round-2)
 
