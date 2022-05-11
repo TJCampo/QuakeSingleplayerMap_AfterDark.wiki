@@ -15,6 +15,16 @@ Another complaint was the number of enemies in certain areas. It can feel overwh
 ### Issue 3
 There are no secrets. What Quake map has no secrets. I have an idea of where to put a secret so I will need to implement that soon.
 
+## Iteration Ideas
+
+### Iteration 1
+
+Fleshing out the tunnel area more is the most important thing on this list.
+
+### Iteration 2
+
+My next task is to add some secrets. I have one planned, but might add more if time permits. 
+
 
 
 
