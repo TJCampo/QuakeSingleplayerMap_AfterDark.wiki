@@ -17,5 +17,5 @@ The doors open to a long staircase that leads to the teleporter. This gives the 
 
 ## Gameplay Walkthrough
 
-[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=rHXU0fGELFU)
+[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=rHXU0fGELFU)](https://www.youtube.com/watch?v=rHXU0fGELFU)
 
