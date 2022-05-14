@@ -3,4 +3,4 @@ This was a very enjoyable learning experience. You can play the map [here](https
 
 A full video walkthrough is also available.
 
-[Youtube Thumbnail](https://yt-embed.herokuapp.com/embed?v=RxjRKSO96Lk)
+[![Youtube Thumbnail](https://yt-embed.herokuapp.com/embed?v=RxjRKSO96Lk)
