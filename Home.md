@@ -1,5 +1,7 @@
 Welcome to the QuakeSingleplayerMap_AfterDark wiki!
 
+[Final Map Walkthrough](https://github.com/TJCampo/QuakeSingleplayerMap_AfterDark/wiki/Final-Map-Walkthrough)
+
 [Theme](https://github.com/TJCampo/QuakeSingleplayerMap_AfterDark/wiki/Theme)
 
 [Wads](https://github.com/TJCampo/QuakeSingleplayerMap_AfterDark/wiki/Wads)
@@ -15,8 +17,6 @@ Welcome to the QuakeSingleplayerMap_AfterDark wiki!
 [Lighting and Textures](https://github.com/TJCampo/QuakeSingleplayerMap_AfterDark/wiki/Lighting-and-Textures)
 
 [Iteration](https://github.com/TJCampo/QuakeSingleplayerMap_AfterDark/wiki/Iteration)
-
-[Final Map Walkthrough](https://github.com/TJCampo/QuakeSingleplayerMap_AfterDark/wiki/Final-Map-Walkthrough)
 
 [Playtest 1](https://github.com/TJCampo/QuakeSingleplayerMap_AfterDark/wiki/Playtest-Round-1)
 
