@@ -1,5 +1,5 @@
 ### Creating a theme
 In order to help focus my vision for the level, I went and found some wads that I felt reflected the theme I had in mind and created my own custom wad file with the textures that I found most interesting. The wads also helped narrow down my theme. 
 
-The theme for my level is an overrun medieval village in the shadow of a wealthy estate. It is the middle of the night and something horrible has happened. The undead roam the town and unholy creatures threaten to rip apart those they find. You must find a way inside the manor to survive the night. 
+Originally the theme for my level is an overrun medieval village in the shadow of a wealthy estate. I mention this because during the greybox stage, I realized that my initial plan had flaws. One was that the map was too ambitious and wouldn't be finished in time. Another problem that specifically related to theming was that it didn't feel like a Quake map. Those two problems combined resulted in me narrowing down the scope and theme to a sewer themed level that you descend deeper and deeper into.
 
